@@ -13,6 +13,8 @@ alias grep='grep --color=auto'
 alias lsla='ls -la --color=auto'
 alias llla='ll -la --color=auto'
 alias c='clear'
+alias ..='cd ..'
+alias ...='cd ../..'
 alias grepc='grep --color=always --color=auto --color-match=31'
 
 touchvim (){
